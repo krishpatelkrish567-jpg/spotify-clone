@@ -2,7 +2,10 @@ body{
     color:white;
     background-color: black;
 }
-img{
-    width:10px;
-    height: 10px;
+
+.left{
+    width:25vw;
+}
+.right{
+    width:75vw;
 }
