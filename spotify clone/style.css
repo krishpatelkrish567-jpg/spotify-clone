@@ -1,6 +1,35 @@
+*{
+    margin:0;
+    padding: 0;
+}
 body{
     color:white;
     background-color: black;
+}
+.logo img{
+    width:65px;
+    height: 65px;
+    margin-left:15px;
+}
+.home img{
+    width:65px;
+    height: 65px;
+}
+.search img{
+    width:70px;
+    height: 65px;
+}
+.sign{
+    margin-top:20px;
+    margin-left:1084px;
+}
+.btn{
+    text-align:center;
+    margin-bottom: 13px;
+    margin-left: 21px;
+    width:100px;
+    border:1px solid black;
+    border-radius:100px;
 }
 
 .left{
