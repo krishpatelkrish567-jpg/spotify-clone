@@ -1,6 +1,9 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
 *{
     margin:0;
     padding: 0;
+    font-family: "Roboto", sans-serif;
 }
 body{
     color:white;
@@ -54,6 +57,15 @@ body{
     background-color: #262729;
     color: white;
     font-size:20px;
+}
+.leftcontainer{
+    border: 2px solid red;
+    margin-top: 35px;
+    height:115px;
+}
+.createplaylist{
+    padding-top: 15px;
+    padding-left: 12px;
 }
 
 .left{
