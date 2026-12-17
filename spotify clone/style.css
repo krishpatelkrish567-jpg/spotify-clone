@@ -24,10 +24,29 @@ body{
     width:65px;
     height: 65px;
 }
-.search img{
-    width:70px;
-    height: 65px;
+.search{
+    display: flex;
+    align-items: center;
+    gap:1px;
 }
+.search input{
+    height: 35px;
+    width:220px;
+    color:white;
+    caret-color: white;
+    outline:none;
+    background-color:#1f1f22 ;  
+    border:1px solid black;
+    border-radius: 6px;
+}
+.search input placeholder{
+    color:white;
+}
+.search img{
+    width: 65px;
+    height: 60px;
+}
+
 .sign{
     margin-top:20px;
     margin-left:1084px;
