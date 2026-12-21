@@ -205,5 +205,29 @@ body{
         padding-top: 49px;
     padding-right: 39px;
 }
+.cardcontainer{
+    display: flex;
+    gap:10px;
+}
+
+.card-1 img{
+    position:relative;
+    margin-top: 15px;
+    margin-left: 42px;
+    width: 170PX;
+    height: 170px;
+    border-style: none;
+    border: 1px solid black;
+    border-radius: 15px;
+}
+.card-1 h4{
+    padding-left:41px;
+}
+.card-1 p{
+     padding-top: 10px;
+    padding-left: 41px;
+    font-size: 11px;
+    font-weight: 400;
+}
 
 
