@@ -61,9 +61,13 @@ body{
 .button a{
     padding-right: 18px;
     text-decoration: none;
-    color: white;
+    color: #747474;
     font-size: 14px;
     font-weight: bold;
+    cursor: pointer;
+}
+.signupbtn:hover{
+     color:white
 }
 .button button{
     width: 116px;
@@ -75,7 +79,12 @@ body{
     font-size: 18px;
     cursor: pointer;
     font-weight: 500;
+    cursor: pointer;
 }
+.login:hover{
+    background-color: #c6c2c2;
+}
+
 
 .librarysec{
     height: 100vh;
@@ -210,6 +219,8 @@ body{
     gap:10px;
 }
 
+
+
 .card-1 img{
     position:relative;
     margin-top: 15px;
@@ -228,6 +239,16 @@ body{
     padding-left: 41px;
     font-size: 11px;
     font-weight: 400;
+}
+.card-1 svg{
+    left: 540px;
+    position: absolute;
+    top: 260px;
+    opacity: 0;
+    transition: 1s;
+}
+.card-1:hover svg{
+    opacity: 1;
 }
 
 
