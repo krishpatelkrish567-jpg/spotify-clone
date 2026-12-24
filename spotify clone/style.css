@@ -250,5 +250,19 @@ body{
 .card-1:hover svg{
     opacity: 1;
 }
+.playbar{
+    position:absolute;
+    bottom:0;
+    width:100%;
+    background-color: green;
+    padding:12px;
+}
+
+.songbuttons{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap:20px;
+}
 
 
