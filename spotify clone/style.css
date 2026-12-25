@@ -12,7 +12,7 @@
 .right{
     width:75vw;
     background-color: #121212;
-
+    position:relative;
 }
 body{
     color:white;
@@ -219,6 +219,9 @@ body{
     gap:10px;
 }
 
+.card-1{
+    position:relative;
+}
 
 
 .card-1 img{
@@ -241,9 +244,9 @@ body{
     font-weight: 400;
 }
 .card-1 svg{
-    left: 540px;
     position: absolute;
-    top: 260px;
+    left:150px;
+    top:125px;
     opacity: 0;
     transition: 1s;
 }
