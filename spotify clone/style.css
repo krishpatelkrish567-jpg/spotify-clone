@@ -254,11 +254,14 @@ body{
     opacity: 1;
 }
 .playbar{
-    position:absolute;
-    bottom:0;
-    width:100%;
-    background-color: green;
+    position:fixed;
+    margin-top:193px;
+    margin-left:18px;
     padding:12px;
+    width: 70vw;
+    filter:invert(1);
+    background-color: #d0c9c9;
+    border-radius:11px;
 }
 
 .songbuttons{
