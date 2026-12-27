@@ -26,3 +26,19 @@ async function main(params) {
     audio.play();
 }
 main();
+
+
+let buttons = document.querySelectorAll(".playbtn");
+buttons.forEach(button => {
+   button.addEventListener("click", () => {
+        let song = button.dataset.song;
+        if (audio.src.endsWith(song) && !audio.paused) {
+            audio.pause();
+        }
+        else {
+            audio.pause();
+            audio.src = song;
+            audio.play();
+        }
+    });
+});
