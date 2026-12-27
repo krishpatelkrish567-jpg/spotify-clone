@@ -271,4 +271,30 @@ body{
     gap:20px;
 }
 
+.seekbar{
+    width:98%;
+    height: 4px;
+     background-color:black;
+    border-radius: 10px;
+    position: absolute;
+    bottom: 1px;
+    left:1%;
+}
+
+.circle{
+    width:12px;
+    height: 12px;
+    border-radius: 50%;
+    position: absolute;
+    background-color: black;
+    left:0%;
+    top:50%;
+    transform: translate(-50%,-50%);
+    transition: left 0.5s;
+}
+
+.songbuttons img{
+    cursor: pointer;
+}
+
 
