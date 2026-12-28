@@ -28,17 +28,67 @@ async function main(params) {
 main();
 
 
-let buttons = document.querySelectorAll(".playbtn");
-buttons.forEach(button => {
-   button.addEventListener("click", () => {
-        let song = button.dataset.song;
-        if (audio.src.endsWith(song) && !audio.paused) {
-            audio.pause();
-        }
-        else {
-            audio.pause();
-            audio.src = song;
-            audio.play();
-        }
-    });
+
+let audio = new Audio("songs/Zeher.mp3");
+
+audio.addEventListener("loadedmetadata", () => {
+    console.log("Song loaded");
+    console.log(audio.duration);
+    document.querySelector(".songinfo").innerHTML = "Zeher";
+    document.querySelector(".songtime").innerHTML = audio.duration;
 });
+
+let playbtn = document.querySelector(".playbtn");
+
+console.log(playbtn);
+
+playbtn.addEventListener("click", () => {
+
+    if (audio.paused) {
+        audio.play();
+    }
+    else {
+        audio.pause();
+    }
+
+});
+
+let play = document.querySelector(".songbuttons img:nth-child(2)");
+
+play.addEventListener("click", () => {
+    if (audio.paused) {
+        audio.play();
+    }
+    else {
+        audio.pause();
+    }
+});
+
+audio.addEventListener("play", () => {
+    play.src = "pause.svg";
+});
+
+audio.addEventListener("pause", () => {
+    play.src = "play.svg";
+});
+
+let songinfo = document.querySelector(".songinfo");
+let songtime = document.querySelector(".songtime");
+let circle = document.querySelector(".circle");
+
+function formatTime(time) {
+    let min = Math.floor(time / 60);
+    let sec = Math.floor(time % 60);
+    return String(min).padStart(2, "0") + ":" + String(sec).padStart(2, "0");
+}
+
+audio.addEventListener("loadedmetadata", () => {
+    songinfo.innerHTML = audio.src.split("/").pop().replace(".mp3", "");
+    songtime.innerHTML = "00:00 / " + formatTime(audio.duration);
+});
+
+audio.addEventListener("timeupdate", () => {
+    songtime.innerHTML = formatTime(audio.currentTime) + " / " + formatTime(audio.duration);
+    circle.style.left = (audio.currentTime / audio.duration) * 100 + "%";
+});
+
