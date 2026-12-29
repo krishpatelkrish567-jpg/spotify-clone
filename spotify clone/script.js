@@ -92,3 +92,8 @@ audio.addEventListener("timeupdate", () => {
     circle.style.left = (audio.currentTime / audio.duration) * 100 + "%";
 });
 
+document.querySelector(".seekbar").addEventListener("click", e => {
+    let percent = (e.offsetX / e.target.getBoundingClientRect().width) * 100;
+    circle.style.left = percent + "%";
+    audio.currentTime = (audio.duration * percent) / 100;
+});
