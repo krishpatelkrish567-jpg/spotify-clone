@@ -312,5 +312,107 @@ body{
     color: white;
     font-size: 16px;
 }
+.hamburger{
+    display: none;
+}
+
+@media screen and (max-width:600px){
+    .left{
+        display: none;
+    }
+    .right{
+        width:100%;
+    }
+    .head {
+        height: 75px;
+        width: 100%;
+    }
+
+    .head ul {
+        display: flex;
+        align-items: center;
+        gap: 0px;
+    }
+
+    .logo img {
+        width: 40px;
+        height: 40px;
+        margin-left: 0;
+    }
+
+    .home img {
+        width: 40px;
+        height: 40px;
+    }
+
+    .search img {
+        width: 35px;
+        height: 40px;
+    }
+
+    .search input {
+        width: 110px;
+        height: 32px;
+        font-size: 11px;
+    }
+
+    .left {
+        display: none;
+    }
+
+    .right {
+        width: 100%;
+    }
+
+.header {
+    position: absolute;
+    top: -58px; 
+    right: 8px;
+    margin: 0;
+    z-index: 10;
+}
+
+    .button {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+    }
+
+    .button a {
+        padding: 0;
+        font-size: 11px;
+    }
+
+    .button button {
+        width: 65px;
+        height: 38px;
+        font-size: 12px;
+    }
+
+     
+    .playbar {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .seekbar {
+    width: 100%;
+    left: 0;
+    bottom: 10px;
+}
+
+.hamburger{
+      display: block;
+    width: 24px;
+    height: 24px;
+    object-fit: contain;
+    filter: invert(1);
+    margin-left: 5px;
+    flex-shrink: 0;
+    cursor: pointer;
+    position: relative;
+    margin-top: 22px;
+}
+}
 
 
