@@ -413,6 +413,28 @@ body{
     position: relative;
     margin-top: 22px;
 }
+       .left {
+        display: block;
+        position: fixed;
+        top: 90px;
+        left: 0;
+        width: 70vw;
+        max-width: 300px;
+        height: calc(100vh - 90px);
+        background-color: #121212;
+        z-index: 99;
+        overflow-y: auto;
+
+        transform: translateX(-100%);
+        visibility: hidden;
+
+        transition: transform 0.3s ease, visibility 0.3s;
+    }
+
+    .left.show {
+        transform: translateX(0);
+        visibility: visible;
+    }
 }
 
 
