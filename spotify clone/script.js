@@ -97,3 +97,10 @@ document.querySelector(".seekbar").addEventListener("click", e => {
     circle.style.left = percent + "%";
     audio.currentTime = (audio.duration * percent) / 100;
 });
+
+let hamburger = document.querySelector(".hamburger");
+let left = document.querySelector(".left");
+
+hamburger.addEventListener("click", () => {
+    left.classList.toggle("show");
+});
