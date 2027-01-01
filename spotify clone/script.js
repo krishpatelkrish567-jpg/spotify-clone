@@ -104,3 +104,36 @@ let left = document.querySelector(".left");
 hamburger.addEventListener("click", () => {
     left.classList.toggle("show");
 });
+
+let previous = document.querySelector(".songbuttons img[alt='previous']");
+let next = document.querySelector(".songbuttons img[alt='next']");
+
+function playMusic(track) {
+    audio.src = track;
+    audio.play();
+}
+
+previous.addEventListener("click", () => {
+
+    audio.pause();
+
+    let index = songs.indexOf(audio.src);
+
+    if (index - 1 >= 0) {
+        playMusic(songs[index - 1]);
+    }
+
+});
+
+
+next.addEventListener("click", () => {
+
+    audio.pause();
+
+    let index = songs.indexOf(audio.src);
+
+    if (index + 1 < songs.length) {
+        playMusic(songs[index + 1]);
+    }
+
+});
